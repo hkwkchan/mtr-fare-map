@@ -9,57 +9,99 @@
 </head>
 <body>
     <main>
-        <header>
-            <h1>MTR Fare Finder 港鐵票價查詢</h1>
-            <p>Choose your start and destination stations to see a suggested route and adult Octopus fare.
-                <br/>選擇起點及目的地車站以查看建議路線及成人八達通車費。</p>
-        </header>
-
-        <section class="card" aria-label="Find a route">
-            <div id="station-loading" class="loading" role="status">
-                <span class="spinner" aria-hidden="true"></span>
-            </div>
-            <form id="route-form" hidden>
-                <div class="fields">
-                    <div>
-                        <label for="start">Start station / 起點車站</label>
+        <section id="network-map" class="network-map" aria-label="MTR network route map">
+            <aside class="left-panel" aria-label="Route controls and details">
+                <div class="network-toolbar">
+                    <h3>MTR Fare Finder 港鐵票價查詢</h3>
+                    <div id="station-loading" class="loading" role="status">
+                        <span class="spinner" aria-hidden="true"></span>
+                    </div>
+                    <form id="route-form" hidden>
+                    <div class="station-field">
+                        <label class="station-icon" for="start" title="Start station / 起點車站">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <circle cx="12" cy="12" r="1"></circle>
+                            </svg>
+                            <span class="visually-hidden">Start station / 起點車站</span>
+                        </label>
                         <div class="station-picker">
                             <input id="start" name="start" type="text" autocomplete="off" required
-                                placeholder="Type a station name / 輸入車站名稱" aria-autocomplete="list"
+                                placeholder="Start / 起點" aria-autocomplete="list"
                                 aria-controls="start-suggestions" aria-expanded="false">
                             <div class="suggestions" id="start-suggestions" role="listbox" hidden></div>
                         </div>
                     </div>
-                    <div>
-                        <label for="destination">Destination station / 目的地車站</label>
+                    <span class="route-direction" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12h14"></path>
+                            <path d="m12 5 7 7-7 7"></path>
+                        </svg>
+                    </span>
+                    <div class="station-field">
+                        <label class="station-icon" for="destination" title="Destination station / 目的地車站">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span class="visually-hidden">Destination station / 目的地車站</span>
+                        </label>
                         <div class="station-picker">
                             <input id="destination" name="destination" type="text" autocomplete="off" required
-                                placeholder="Type a station name / 輸入車站名稱" aria-autocomplete="list"
+                                placeholder="Destination / 目的地" aria-autocomplete="list"
                                 aria-controls="destination-suggestions" aria-expanded="false">
                             <div class="suggestions" id="destination-suggestions" role="listbox" hidden></div>
                         </div>
                     </div>
+                    <button id="submit" type="submit" aria-label="Search route / 查詢路線"
+                        title="Search route / 查詢路線">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                    <button id="reset" type="button" aria-label="Reset route / 重設路線"
+                        title="Reset route / 重設路線">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M3 12a9 9 0 1 0 3-6.7L3 8"></path>
+                            <path d="M3 3v5h5"></path>
+                        </svg>
+                    </button>
+                    </form>
                 </div>
-                <button id="submit" type="submit">Find route and fare 查詢路線及車費</button>
-            </form>
-            <p id="message" role="status" aria-live="polite"></p>
-        </section>
+                <p id="message" role="status" aria-live="polite"></p>
 
-        <section id="results" class="card results" aria-labelledby="results-heading" hidden>
-            <h2 id="results-heading">Route and fare 路線及車費</h2>
-            <div class="fare">
-                <span class="fare-label">Adult Octopus fare 成人八達通車費</span>
-                <span id="fare-price">—</span>
+                <section id="results" class="results" aria-labelledby="results-heading" hidden>
+                    <div class="fare">
+                        <span class="fare-label">Adult Octopus fare 成人八達通車費</span>
+                        <span id="fare-price">—</span>
+                    </div>
+                    <ol id="legs" class="route-list" aria-label="Route stations / 路線車站"></ol>
+                </section>
+            </aside>
+            <div class="map-panel">
+                <div id="mtr-map" role="img" aria-label="MTR route map"></div>
+                <div class="map-zoom-controls" role="group" aria-label="Map zoom controls">
+                    <button id="zoom-in" type="button" aria-label="Zoom in" title="Zoom in" disabled>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 5v14"></path>
+                            <path d="M5 12h14"></path>
+                        </svg>
+                    </button>
+                    <button id="zoom-out" type="button" aria-label="Zoom out" title="Zoom out" disabled>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                        </svg>
+                    </button>
+                </div>
             </div>
-            <table>
-                <thead>
-                    <tr>
-                        <th scope="col">Leg / 路段</th>
-                        <th scope="col">Stations / 車站</th>
-                    </tr>
-                </thead>
-                <tbody id="legs"></tbody>
-            </table>
         </section>
     </main>
     <footer>
@@ -70,15 +112,263 @@
         const form = document.querySelector("#route-form");
         const stationLoading = document.querySelector("#station-loading");
         const submitButton = document.querySelector("#submit");
+        const resetButton = document.querySelector("#reset");
         const message = document.querySelector("#message");
         const results = document.querySelector("#results");
         const farePrice = document.querySelector("#fare-price");
         const legsBody = document.querySelector("#legs");
+        const mtrMap = document.querySelector("#mtr-map");
+        const zoomInButton = document.querySelector("#zoom-in");
+        const zoomOutButton = document.querySelector("#zoom-out");
         const stationInputs = [
             document.getElementById("start"),
             document.getElementById("destination")
         ];
         let stations;
+        let mapSvg;
+        let latestMapRoute = null;
+        let latestMapStart = null;
+        let latestMapDestination = null;
+        let activeMapTarget = "start";
+        let handleMapStationSelection = () => {};
+        let baseMapView;
+        let currentMapView;
+        let ignoreNextMapClick = false;
+
+        const clamp = (value, minimum, maximum) => Math.min(Math.max(value, minimum), maximum);
+
+        const updateZoomButtons = () => {
+            if (!baseMapView || !currentMapView) {
+                return;
+            }
+            const zoom = baseMapView.width / currentMapView.width;
+            zoomInButton.disabled = zoom >= 5;
+            zoomOutButton.disabled = zoom <= 1;
+        };
+
+        const setMapView = (nextView) => {
+            currentMapView = {
+                x: clamp(nextView.x, baseMapView.x, baseMapView.x + baseMapView.width - nextView.width),
+                y: clamp(nextView.y, baseMapView.y, baseMapView.y + baseMapView.height - nextView.height),
+                width: nextView.width,
+                height: nextView.height
+            };
+            mapSvg.setAttribute("viewBox",
+                `${currentMapView.x} ${currentMapView.y} ${currentMapView.width} ${currentMapView.height}`);
+            updateZoomButtons();
+        };
+
+        const zoomMap = (factor, anchorX, anchorY) => {
+            if (!mapSvg || !baseMapView || !currentMapView) {
+                return;
+            }
+            const currentZoom = baseMapView.width / currentMapView.width;
+            const nextZoom = clamp(currentZoom * factor, 1, 5);
+            const width = baseMapView.width / nextZoom;
+            const height = baseMapView.height / nextZoom;
+            const centerX = anchorX ?? currentMapView.x + currentMapView.width / 2;
+            const centerY = anchorY ?? currentMapView.y + currentMapView.height / 2;
+            const xRatio = (centerX - currentMapView.x) / currentMapView.width;
+            const yRatio = (centerY - currentMapView.y) / currentMapView.height;
+            setMapView({
+                x: centerX - width * xRatio,
+                y: centerY - height * yRatio,
+                width,
+                height
+            });
+        };
+
+        const setupMapNavigation = () => {
+            const {x, y, width, height} = mapSvg.viewBox.baseVal;
+            baseMapView = {x, y, width, height};
+            currentMapView = {...baseMapView};
+            let dragState = null;
+
+            const mapPoint = (clientX, clientY) => {
+                const point = mapSvg.createSVGPoint();
+                point.x = clientX;
+                point.y = clientY;
+                return point.matrixTransform(mapSvg.getScreenCTM().inverse());
+            };
+
+            zoomInButton.addEventListener("click", () => zoomMap(1.25));
+            zoomOutButton.addEventListener("click", () => zoomMap(0.8));
+            mapSvg.addEventListener("wheel", (event) => {
+                event.preventDefault();
+                const point = mapPoint(event.clientX, event.clientY);
+                zoomMap(event.deltaY < 0 ? 1.18 : 1 / 1.18, point.x, point.y);
+            }, {passive: false});
+
+            mapSvg.addEventListener("pointerdown", (event) => {
+                if (event.button !== 0 || baseMapView.width / currentMapView.width <= 1) {
+                    return;
+                }
+                dragState = {
+                    pointerId: event.pointerId,
+                    x: event.clientX,
+                    y: event.clientY,
+                    view: {...currentMapView},
+                    matrix: mapSvg.getScreenCTM(),
+                    moved: false
+                };
+            });
+
+            mapSvg.addEventListener("pointermove", (event) => {
+                if (!dragState || event.pointerId !== dragState.pointerId) {
+                    return;
+                }
+                const deltaX = event.clientX - dragState.x;
+                const deltaY = event.clientY - dragState.y;
+                if (Math.hypot(deltaX, deltaY) < 3 && !dragState.moved) {
+                    return;
+                }
+                if (!dragState.moved) {
+                    dragState.moved = true;
+                    mapSvg.setPointerCapture(event.pointerId);
+                    mapSvg.classList.add("is-dragging");
+                }
+                setMapView({
+                    ...dragState.view,
+                    x: dragState.view.x - deltaX / dragState.matrix.a,
+                    y: dragState.view.y - deltaY / dragState.matrix.d
+                });
+            });
+
+            const finishDrag = (event) => {
+                if (!dragState || event.pointerId !== dragState.pointerId) {
+                    return;
+                }
+                ignoreNextMapClick = dragState.moved;
+                dragState = null;
+                mapSvg.classList.remove("is-dragging");
+            };
+
+            mapSvg.addEventListener("pointerup", finishDrag);
+            mapSvg.addEventListener("pointercancel", finishDrag);
+            mapSvg.addEventListener("click", (event) => {
+                if (ignoreNextMapClick) {
+                    event.preventDefault();
+                    event.stopImmediatePropagation();
+                    ignoreNextMapClick = false;
+                }
+            }, true);
+            updateZoomButtons();
+        };
+
+        const clearMapHighlight = () => {
+            latestMapRoute = null;
+            latestMapStart = null;
+            latestMapDestination = null;
+            if (!mapSvg) {
+                return;
+            }
+            mapSvg.querySelectorAll(".map-dimmed, .map-highlight, .map-start, .map-destination")
+                .forEach((element) => {
+                    element.classList.remove("map-dimmed", "map-highlight", "map-start", "map-destination");
+                });
+        };
+
+        const highlightMapRoute = (route, start, destination) => {
+            if (!mapSvg) {
+                latestMapRoute = route;
+                latestMapStart = start;
+                latestMapDestination = destination;
+                return;
+            }
+            clearMapHighlight();
+            latestMapRoute = route;
+            latestMapStart = start;
+            latestMapDestination = destination;
+
+            const allDrawable = [
+                ...mapSvg.querySelectorAll("#network-lines path"),
+                ...mapSvg.querySelectorAll("#stations [data-station]"),
+                ...mapSvg.querySelectorAll("#labels [data-station]"),
+                ...mapSvg.querySelectorAll("#interchange-links line"),
+                ...mapSvg.querySelectorAll("#legend")
+            ];
+            allDrawable.forEach((element) => element.classList.add("map-dimmed"));
+
+            const highlightedStations = new Set();
+            const highlightedEdges = new Set();
+            const paths = [...mapSvg.querySelectorAll("#network-lines path")];
+
+            route.legs.forEach((leg) => {
+                leg.stations.forEach((station) => highlightedStations.add(station.englishName));
+
+                if (leg.line === "WALK") {
+                    return;
+                }
+
+                for (let index = 0; index < leg.stations.length - 1; index++) {
+                    const from = leg.stations[index].englishName;
+                    const to = leg.stations[index + 1].englishName;
+                    const path = paths.find((candidate) => {
+                        if (!candidate.dataset.lineId || candidate.dataset.lineId.toLowerCase().split("-")[0] !== leg.line.toLowerCase()) {
+                            return false;
+                        }
+                        return (candidate.dataset.from === from && candidate.dataset.to === to)
+                            || (candidate.dataset.from === to && candidate.dataset.to === from);
+                    });
+                    if (path) {
+                        highlightedEdges.add(path);
+                    }
+                }
+            });
+
+            highlightedEdges.forEach((path) => {
+                path.classList.remove("map-dimmed");
+                path.classList.add("map-highlight");
+            });
+
+            mapSvg.querySelectorAll("[data-station]").forEach((element) => {
+                const stationName = element.dataset.station;
+                if (!highlightedStations.has(stationName)) {
+                    element.classList.add("map-dimmed");
+                    return;
+                }
+                element.classList.remove("map-dimmed");
+                element.classList.add("map-highlight");
+            });
+
+            const startName = start.englishName;
+            const destinationName = destination.englishName;
+            mapSvg.querySelectorAll(`[data-station="${CSS.escape(startName)}"]`)
+                .forEach((element) => element.classList.add("map-start"));
+            mapSvg.querySelectorAll(`[data-station="${CSS.escape(destinationName)}"]`)
+                .forEach((element) => element.classList.add("map-destination"));
+        };
+
+        fetch("/hk-mtr.svg")
+            .then((response) => {
+                if (!response.ok) {
+                    throw new Error("The MTR map could not be loaded.");
+                }
+                return response.text();
+            })
+            .then((svgText) => {
+                mtrMap.innerHTML = svgText;
+                mapSvg = mtrMap.querySelector("svg");
+                setupMapNavigation();
+                mapSvg.querySelectorAll("#stations [data-station]").forEach((stationElement) => {
+                    stationElement.addEventListener("click", () => {
+                        handleMapStationSelection(stationElement.dataset.station);
+                    });
+                    stationElement.addEventListener("keydown", (event) => {
+                        if (event.key === "Enter" || event.key === " ") {
+                            event.preventDefault();
+                            handleMapStationSelection(stationElement.dataset.station);
+                        }
+                    });
+                    stationElement.style.cursor = "pointer";
+                });
+                if (latestMapRoute && latestMapStart && latestMapDestination) {
+                    highlightMapRoute(latestMapRoute, latestMapStart, latestMapDestination);
+                }
+            })
+            .catch(() => {
+                mtrMap.textContent = "MTR map unavailable.";
+            });
 
         const loadStations = async () => {
             let lastError;
@@ -120,6 +410,12 @@
             .finally(() => {
                 stationLoading.hidden = true;
             });
+
+        let routeRequest = 0;
+        const cancelRouteRequest = () => {
+            routeRequest++;
+            submitButton.disabled = false;
+        };
 
         let scheduleRequest = 0;
         const clearStartSchedule = () => {
@@ -234,6 +530,10 @@
                     selectedStation = null;
                     input.value = "";
                 }
+                if (selectedStation) {
+                    closeSuggestions();
+                    return;
+                }
                 const query = input.value.trim();
                 closeSuggestions();
                 activeIndex = -1;
@@ -272,7 +572,11 @@
                         input.value = stationLabel(station);
                         closeSuggestions();
                         showMessage("");
+                        cancelRouteRequest();
+                        clearMapHighlight();
+                        activeMapTarget = "destination";
                         onUpdate();
+                        previewMapSelection();
                     };
 
                     option.addEventListener("click", selectStation);
@@ -291,8 +595,10 @@
 
             input.addEventListener("input", () => {
                 selectedStation = null;
+                cancelRouteRequest();
                 results.hidden = true;
                 clearStartSchedule();
+                clearMapHighlight();
                 showSuggestions();
                 onUpdate();
             });
@@ -335,6 +641,16 @@
 
             return {
                 getSelectedStation: () => selectedStation,
+                setSelectedStation: (station) => {
+                    selectedStation = station;
+                    input.value = stationLabel(station);
+                    closeSuggestions();
+                },
+                clear: () => {
+                    selectedStation = null;
+                    input.value = "";
+                    closeSuggestions();
+                },
                 closeSuggestions,
                 refreshSuggestions: showSuggestions
             };
@@ -353,6 +669,77 @@
             () => startPicker.getSelectedStation()
         );
 
+        const previewMapSelection = () => {
+            clearMapHighlight();
+            if (!mapSvg) {
+                return;
+            }
+            const start = startPicker.getSelectedStation();
+            const destination = destinationPicker.getSelectedStation();
+            if (start) {
+                mapSvg.querySelectorAll(`[data-station="${CSS.escape(start.englishName)}"]`)
+                    .forEach((element) => element.classList.add("map-highlight", "map-start"));
+            }
+            if (destination) {
+                mapSvg.querySelectorAll(`[data-station="${CSS.escape(destination.englishName)}"]`)
+                    .forEach((element) => element.classList.add("map-highlight", "map-destination"));
+            }
+        };
+
+        stationInputs.forEach((input) => {
+            input.addEventListener("focus", () => {
+                activeMapTarget = input.id;
+            });
+        });
+
+        handleMapStationSelection = (englishName) => {
+            if (!stations) {
+                return;
+            }
+            const station = stations.find((candidate) => candidate.englishName === englishName);
+            if (!station) {
+                return;
+            }
+
+            results.hidden = true;
+            message.textContent = "";
+            cancelRouteRequest();
+            clearStartSchedule();
+            if (activeMapTarget === "destination") {
+                const start = startPicker.getSelectedStation();
+                if (station.stationId === start?.stationId) {
+                    message.textContent = "Choose a destination different from the start station.";
+                    message.dataset.error = "true";
+                    return;
+                }
+                destinationPicker.setSelectedStation(station);
+                activeMapTarget = "destination";
+            } else {
+                startPicker.setSelectedStation(station);
+                if (destinationPicker.getSelectedStation()?.stationId === station.stationId) {
+                    destinationPicker.clear();
+                }
+                activeMapTarget = "destination";
+            }
+            message.dataset.error = "false";
+            destinationPicker.refreshSuggestions();
+            previewMapSelection();
+        };
+
+        resetButton.addEventListener("click", () => {
+            startPicker.clear();
+            destinationPicker.clear();
+            activeMapTarget = "start";
+            results.hidden = true;
+            message.textContent = "";
+            message.dataset.error = "false";
+            cancelRouteRequest();
+            clearStartSchedule();
+            clearMapHighlight();
+            destinationPicker.refreshSuggestions();
+            document.getElementById("start").focus();
+        });
+
         const readError = async (response, fallback) => {
             try {
                 const body = await response.json();
@@ -368,45 +755,59 @@
                 : station.englishName;
         };
 
+        const lineColors = {
+            AEL: "#00888a",
+            DRL: "#f173ac",
+            EAL: "#53b7e8",
+            ISL: "#0075c2",
+            KTL: "#00ab4e",
+            SIL: "#b5bd00",
+            TCL: "#f7943e",
+            TKL: "#7d499d",
+            TML: "#9a3b26",
+            TWL: "#e2231a"
+        };
+
         const displayRoute = (route) => {
             legsBody.replaceChildren();
             if (route.legs.length === 0) {
-                const row = document.createElement("tr");
-                const cell = document.createElement("td");
-                cell.colSpan = 2;
-                cell.textContent = "You are already at your destination.";
-                row.append(cell);
-                legsBody.append(row);
+                const item = document.createElement("li");
+                item.className = "route-list-item";
+                item.textContent = "You are already at your destination.";
+                legsBody.append(item);
                 return;
             }
 
-            route.legs.forEach((leg, legIndex) => {
-                const row = document.createElement("tr");
-                const lineCell = document.createElement("th");
-                lineCell.scope = "row";
-                lineCell.textContent = leg.line === "WALK" ? "Walk" : leg.line;
-
-                const stationsCell = document.createElement("td");
-                const stationGrid = document.createElement("div");
-                stationGrid.className = "station-grid";
+            const stationById = new Map();
+            route.legs.forEach((leg) => {
                 leg.stations.forEach((station, stationIndex) => {
-                    const stationItem = document.createElement("span");
-                    stationItem.className = "route-station";
-                    const stationName = document.createElement("span");
-                    stationName.textContent = stationLabel(station);
-                    if (legIndex === 0 && stationIndex === 0 && leg.stations.length >= 2) {
-                        const nextTrain = document.createElement("span");
-                        nextTrain.className = "next-train";
-                        nextTrain.setAttribute("role", "status");
-                        nextTrain.setAttribute("aria-live", "polite");
-                        stationName.append(nextTrain);
+                    let routeStation = stationById.get(station.stationId);
+                    if (!routeStation) {
+                        routeStation = {station, line: leg.line, nextLine: null};
+                        stationById.set(station.stationId, routeStation);
                     }
-                    stationItem.append(stationName);
-                    stationGrid.append(stationItem);
+                    if (stationIndex < leg.stations.length - 1) {
+                        routeStation.nextLine = leg.line;
+                    }
                 });
-                stationsCell.append(stationGrid);
-                row.append(lineCell, stationsCell);
-                legsBody.append(row);
+            });
+
+            [...stationById.values()].forEach(({station, line, nextLine}, stationIndex) => {
+                const stationItem = document.createElement("li");
+                stationItem.className = "route-list-item";
+                stationItem.style.setProperty("--line-color", lineColors[line] || "#526170");
+                stationItem.style.setProperty("--next-line-color", lineColors[nextLine] || "#aebbc7");
+                const stationName = document.createElement("span");
+                stationName.textContent = stationLabel(station);
+                if (stationIndex === 0 && route.legs[0].stations.length >= 2) {
+                    const nextTrain = document.createElement("span");
+                    nextTrain.className = "next-train";
+                    nextTrain.setAttribute("role", "status");
+                    nextTrain.setAttribute("aria-live", "polite");
+                    stationName.append(nextTrain);
+                }
+                stationItem.append(stationName);
+                legsBody.append(stationItem);
             });
         };
 
@@ -428,6 +829,7 @@
             }
 
             clearStartSchedule();
+            const currentRouteRequest = ++routeRequest;
             submitButton.disabled = true;
             message.textContent = "Finding your route…";
             message.dataset.error = "false";
@@ -440,7 +842,11 @@
                     throw new Error(await readError(routeResponse, "Could not find a route."));
                 }
                 const route = await routeResponse.json();
+                if (currentRouteRequest !== routeRequest) {
+                    return;
+                }
                 displayRoute(route);
+                highlightMapRoute(route, start, destination);
                 farePrice.textContent = route.fare
                     ? `HK$${(route.fare.octAdultCents / 100).toFixed(2)}`
                     : "Unavailable";
@@ -448,10 +854,15 @@
                 message.textContent = "";
                 updateStartSchedule(start, route.legs[0]);
             } catch (error) {
+                if (currentRouteRequest !== routeRequest) {
+                    return;
+                }
                 message.textContent = error.message || "Could not find a route. Please try again.";
                 message.dataset.error = "true";
             } finally {
-                submitButton.disabled = false;
+                if (currentRouteRequest === routeRequest) {
+                    submitButton.disabled = false;
+                }
             }
         });
     </script>

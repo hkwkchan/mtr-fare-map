@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 160 1795 1140" width="100%" height="100%">
+  <rect x="0" y="160" width="1795" height="1140" fill="#ffffff" />
+<g id="network-lines" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+  <path id="isl-edge-0" d="M 1492.5 1210 L 1492.5 1154 Q 1492.5 1130 1475.02 1113.55" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Chai Wan" data-to="Heng Fa Chuen" />
+  <path id="isl-edge-1" d="M 1475.02 1113.55 L 1467.48 1106.45 Q 1450 1090 1428.28 1079.78" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Heng Fa Chuen" data-to="Shau Kei Wan" />
+  <path id="isl-edge-2" d="M 1428.28 1079.78 L 1386.72 1060.22 Q 1365 1050 1341 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Shau Kei Wan" data-to="Sai Wan Ho" />
+  <path id="isl-edge-3" d="M 1341 1050 L 1280 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Sai Wan Ho" data-to="Tai Koo" />
+  <path id="isl-edge-4" d="M 1280 1050 L 1195 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Tai Koo" data-to="Quarry Bay" />
+  <path id="isl-edge-5" d="M 1195 1050 L 1110 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Quarry Bay" data-to="North Point" />
+  <path id="isl-edge-6" d="M 1110 1050 L 1025 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="North Point" data-to="Fortress Hill" />
+  <path id="isl-edge-7" d="M 1025 1050 L 940 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Fortress Hill" data-to="Tin Hau" />
+  <path id="isl-edge-8" d="M 940 1050 L 855 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Tin Hau" data-to="Causeway Bay" />
+  <path id="isl-edge-9" d="M 855 1050 L 770 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Causeway Bay" data-to="Wan Chai" />
+  <path id="isl-edge-10" d="M 770 1050 L 685 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Wan Chai" data-to="Admiralty" />
+  <path id="isl-edge-11" d="M 685 1050 L 600 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Admiralty" data-to="Central" />
+  <path id="isl-edge-12" d="M 600 1050 L 515 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Central" data-to="Sheung Wan" />
+  <path id="isl-edge-13" d="M 515 1050 L 430 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Sheung Wan" data-to="Sai Ying Pun" />
+  <path id="isl-edge-14" d="M 430 1050 L 345 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="Sai Ying Pun" data-to="HKU" />
+  <path id="isl-edge-15" d="M 345 1050 L 260 1050" stroke="#0075c2" stroke-width="10" data-line-id="isl" data-from="HKU" data-to="Kennedy Town" />
+  <path id="ktl-edge-0" d="M 1535 850 L 1431.5 850 Q 1407.5 850 1390.02 833.55" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Tiu Keng Leng" data-to="Yau Tong" />
+  <path id="ktl-edge-1" d="M 1390.02 833.55 L 1382.48 826.45 Q 1365 810 1365 786" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Yau Tong" data-to="Lam Tin" />
+  <path id="ktl-edge-2" d="M 1365 786 L 1365 730" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Lam Tin" data-to="Kwun Tong" />
+  <path id="ktl-edge-3" d="M 1365 730 L 1365 674 Q 1365 650 1347.52 633.55" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Kwun Tong" data-to="Ngau Tau Kok" />
+  <path id="ktl-edge-4" d="M 1347.52 633.55 L 1339.98 626.45 Q 1322.5 610 1298.5 610" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Ngau Tau Kok" data-to="Kowloon Bay" />
+  <path id="ktl-edge-5" d="M 1298.5 610 L 1237.5 610" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Kowloon Bay" data-to="Choi Hung" />
+  <path id="ktl-edge-6" d="M 1237.5 610 L 1152.5 610" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Choi Hung" data-to="Diamond Hill" />
+  <path id="ktl-edge-7" d="M 1152.5 610 L 1067.5 610" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Diamond Hill" data-to="Wong Tai Sin" />
+  <path id="ktl-edge-8" d="M 1067.5 610 L 982.5 610" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Wong Tai Sin" data-to="Lok Fu" />
+  <path id="ktl-edge-9" d="M 982.5 610 L 897.5 610" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Lok Fu" data-to="Kowloon Tong" />
+  <path id="ktl-edge-10" d="M 897.5 610 L 792.1 610 Q 770 610 757.17 628" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Kowloon Tong" data-to="Shek Kip Mei" />
+  <path id="ktl-edge-11" d="M 757.17 628 L 754.33 632 Q 741.5 650 741.5 672.1" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Shek Kip Mei" data-to="Prince Edward" />
+  <path id="ktl-edge-12" d="M 741.5 672.1 L 741.5 730" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Prince Edward" data-to="Mong Kok" />
+  <path id="ktl-edge-13" d="M 741.5 730 L 741.5 786 Q 741.5 810 765.5 810" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Mong Kok" data-to="Yau Ma Tei" />
+  <path id="ktl-edge-14" d="M 765.5 810 L 916 810 Q 940 810 957.48 826.45" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Yau Ma Tei" data-to="Ho Man Tin" />
+  <path id="ktl-edge-15" d="M 957.48 826.45 L 1025 890" stroke="#00ab4e" stroke-width="10" data-line-id="ktl" data-from="Ho Man Tin" data-to="Whampoa" />
+  <path id="eal-edge-0" d="M 515 250 L 600 250" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Lo Wu" data-to="Sheung Shui" />
+  <path id="eal-edge-1" d="M 600 250 L 685 250" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Sheung Shui" data-to="Fanling" />
+  <path id="eal-edge-2" d="M 685 250 L 770 250" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Fanling" data-to="Tai Wo" />
+  <path id="eal-edge-3" d="M 770 250 L 831 250 Q 855 250 872.48 266.45" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Tai Wo" data-to="Tai Po Market" />
+  <path id="eal-edge-4" d="M 872.48 266.45 L 880.02 273.55 Q 897.5 290 897.5 314" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Tai Po Market" data-to="University" />
+  <path id="eal-edge-5" d="M 897.5 314 L 897.5 370" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="University" data-to="Fo Tan" />
+  <path id="eal-edge-6" d="M 897.5 370 L 897.5 450" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Fo Tan" data-to="Sha Tin" />
+  <path id="eal-edge-7" d="M 897.5 450 L 897.5 530" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Sha Tin" data-to="Tai Wai" />
+  <path id="eal-edge-8" d="M 897.5 530 L 897.5 610" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Tai Wai" data-to="Kowloon Tong" />
+  <path id="eal-edge-9" d="M 897.5 610 L 897.5 706 Q 897.5 730 891.34 753.2" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Kowloon Tong" data-to="Mong Kok East" />
+  <path id="eal-edge-10" d="M 891.34 753.2 L 861.16 866.8 Q 855 890 841.13 909.58" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Mong Kok East" data-to="Hung Hom" />
+  <path id="eal-edge-11" d="M 841.13 909.58 L 783.87 990.42 Q 770 1010 748.28 1020.22" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Hung Hom" data-to="Exhibition Centre" />
+  <path id="eal-edge-12" d="M 748.28 1020.22 L 685 1050" stroke="#53b7e8" stroke-width="10" data-line-id="eal" data-from="Exhibition Centre" data-to="Admiralty" />
+  <path id="eal-lmc-edge-0" d="M 600 250 L 430 290" stroke="#53b7e8" stroke-width="10" data-line-id="eal-lmc" data-from="Sheung Shui" data-to="Lok Ma Chau" />
+  <path id="tml-edge-0" d="M 90 490 L 90 410" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Tuen Mun" data-to="Siu Hong" />
+  <path id="tml-edge-1" d="M 90 410 L 90 354 Q 90 330 107.48 313.55" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Siu Hong" data-to="Tin Shui Wai" />
+  <path id="tml-edge-2" d="M 107.48 313.55 L 118.57 303.11 Q 132.5 290 151.63 290" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Tin Shui Wai" data-to="Long Ping" />
+  <path id="tml-edge-3" d="M 151.63 290 L 155.88 290 Q 175 290 175 309.13" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Long Ping" data-to="Yuen Long" />
+  <path id="tml-edge-4" d="M 175 309.13 L 175 410" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Yuen Long" data-to="Kam Sheung Road" />
+  <path id="tml-edge-5" d="M 175 410 L 175 506 Q 175 530 198.36 535.5" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Kam Sheung Road" data-to="Tsuen Wan West" />
+  <path id="tml-edge-6" d="M 198.36 535.5 L 491.64 604.5 Q 515 610 515 634" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Tsuen Wan West" data-to="Mei Foo" />
+  <path id="tml-edge-7" d="M 515 634 L 515 666 Q 515 690 526.26 711.19" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Mei Foo" data-to="Nam Cheong" />
+  <path id="tml-edge-8" d="M 526.26 711.19 L 631.24 908.81 Q 642.5 930 666.5 930" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Nam Cheong" data-to="Austin" />
+  <path id="tml-edge-9" d="M 666.5 930 L 746 930 Q 770 930 791.72 919.78" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Austin" data-to="East Tsim Sha Tsui" />
+  <path id="tml-edge-10" d="M 791.72 919.78 L 833.28 900.22 Q 855 890 872.48 873.55" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="East Tsim Sha Tsui" data-to="Hung Hom" />
+  <path id="tml-edge-11" d="M 872.48 873.55 L 922.52 826.45 Q 940 810 961.72 799.78" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Hung Hom" data-to="Ho Man Tin" />
+  <path id="tml-edge-12" d="M 961.72 799.78 L 1025 770" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Ho Man Tin" data-to="To Kwa Wan" />
+  <path id="tml-edge-13" d="M 1025 770 L 1088.28 740.22 Q 1110 730 1127.48 713.55" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="To Kwa Wan" data-to="Sung Wong Toi" />
+  <path id="tml-edge-14" d="M 1127.48 713.55 L 1135.02 706.45 Q 1152.5 690 1152.5 666" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Sung Wong Toi" data-to="Kai Tak" />
+  <path id="tml-edge-15" d="M 1152.5 666 L 1152.5 634 Q 1152.5 610 1132.17 597.24" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Kai Tak" data-to="Diamond Hill" />
+  <path id="tml-edge-16" d="M 1132.17 597.24 L 1045.33 542.76 Q 1025 530 1001 530" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Diamond Hill" data-to="Hin Keng" />
+  <path id="tml-edge-17" d="M 1001 530 L 921.5 530 Q 897.5 530 917.83 517.24" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Hin Keng" data-to="Tai Wai" />
+  <path id="tml-edge-18" d="M 917.83 517.24 L 1004.67 462.76 Q 1025 450 1025 426" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Tai Wai" data-to="Che Kung Temple" />
+  <path id="tml-edge-19" d="M 1025 426 L 1025 370" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Che Kung Temple" data-to="Sha Tin Wai" />
+  <path id="tml-edge-20" d="M 1025 370 L 1025 274 Q 1025 250 1049 250" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Sha Tin Wai" data-to="City One" />
+  <path id="tml-edge-21" d="M 1049 250 L 1110 250" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="City One" data-to="Shek Mun" />
+  <path id="tml-edge-22" d="M 1110 250 L 1195 250" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Shek Mun" data-to="Tai Shui Hang" />
+  <path id="tml-edge-23" d="M 1195 250 L 1280 250" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Tai Shui Hang" data-to="Heng On" />
+  <path id="tml-edge-24" d="M 1280 250 L 1365 250" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Heng On" data-to="Ma On Shan" />
+  <path id="tml-edge-25" d="M 1365 250 L 1450 250" stroke="#9a3b26" stroke-width="10" data-line-id="tml" data-from="Ma On Shan" data-to="Wu Kai Sha" />
+  <path id="tcl-edge-0" d="M 175 930 L 260 770" stroke="#f7943e" stroke-width="10" data-line-id="tcl" data-from="Tung Chung" data-to="Sunny Bay" />
+  <path id="tcl-edge-1" d="M 260 770 L 291.24 711.19 Q 302.5 690 322.83 677.24" stroke="#f7943e" stroke-width="10" data-line-id="tcl" data-from="Sunny Bay" data-to="Tsing Yi" />
+  <path id="tcl-edge-2" d="M 322.83 677.24 L 409.67 622.76 Q 430 610 447.48 626.45" stroke="#f7943e" stroke-width="10" data-line-id="tcl" data-from="Tsing Yi" data-to="Lai King" />
+  <path id="tcl-edge-3" d="M 447.48 626.45 L 497.52 673.55 Q 515 690 515 714" stroke="#f7943e" stroke-width="10" data-line-id="tcl" data-from="Lai King" data-to="Nam Cheong" />
+  <path id="tcl-edge-4" d="M 515 714 L 515 850" stroke="#f7943e" stroke-width="10" data-line-id="tcl" data-from="Nam Cheong" data-to="Olympic" />
+  <path id="tcl-edge-5" d="M 515 850 L 515 906 Q 515 930 531.1 947.8" stroke="#f7943e" stroke-width="10" data-line-id="tcl" data-from="Olympic" data-to="Kowloon" />
+  <path id="tcl-edge-6" d="M 531.1 947.8 L 601.3 1025.4" stroke="#f7943e" stroke-width="10" data-line-id="tcl" data-from="Kowloon" data-to="Hong Kong" />
+  <path id="tkl-edge-0" d="M 1705 690 L 1705 746 Q 1705 770 1687.52 786.45" stroke="#7d499d" stroke-width="10" data-line-id="tkl" data-from="Po Lam" data-to="Hang Hau" />
+  <path id="tkl-edge-1" d="M 1687.52 786.45 L 1637.48 833.55 Q 1620 850 1596.32 846.1" stroke="#7d499d" stroke-width="10" data-line-id="tkl" data-from="Hang Hau" data-to="Tseung Kwan O" />
+  <path id="tkl-edge-2" d="M 1596.32 846.1 L 1558.68 839.9 Q 1535 836 1511 836" stroke="#7d499d" stroke-width="10" data-line-id="tkl" data-from="Tseung Kwan O" data-to="Tiu Keng Leng" />
+  <path id="tkl-edge-3" d="M 1511 836 L 1431.5 836 Q 1407.5 836 1391.14 853.56" stroke="#7d499d" stroke-width="10" data-line-id="tkl" data-from="Tiu Keng Leng" data-to="Yau Tong" />
+  <path id="tkl-edge-4" d="M 1391.14 853.56 L 1211.36 1046.44 Q 1195 1064 1171 1064" stroke="#7d499d" stroke-width="10" data-line-id="tkl" data-from="Yau Tong" data-to="Quarry Bay" />
+  <path id="tkl-edge-5" d="M 1171 1064 L 1110 1064" stroke="#7d499d" stroke-width="10" data-line-id="tkl" data-from="Quarry Bay" data-to="North Point" />
+  <path id="tkl-lhp-edge-0" d="M 1620 850 L 1705 930" stroke="#7d499d" stroke-width="10" data-line-id="tkl-lhp" data-from="Tseung Kwan O" data-to="LOHAS Park" />
+  <path id="twl-edge-0" d="M 90 610 L 175 610" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Tsuen Wan" data-to="Tai Wo Hau" />
+  <path id="twl-edge-1" d="M 175 610 L 260 610" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Tai Wo Hau" data-to="Kwai Hing" />
+  <path id="twl-edge-2" d="M 260 610 L 345 610" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Kwai Hing" data-to="Kwai Fong" />
+  <path id="twl-edge-3" d="M 345 610 L 430 610" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Kwai Fong" data-to="Lai King" />
+  <path id="twl-edge-4" d="M 430 610 L 515 610" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Lai King" data-to="Mei Foo" />
+  <path id="twl-edge-5" d="M 515 610 L 557.5 610" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Mei Foo" data-to="Lai Chi Kok" />
+  <path id="twl-edge-6" d="M 557.5 610 L 600 610" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Lai Chi Kok" data-to="Cheung Sha Wan" />
+  <path id="twl-edge-7" d="M 600 610 L 661 610 Q 685 610 702.48 626.45" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Cheung Sha Wan" data-to="Sham Shui Po" />
+  <path id="twl-edge-8" d="M 702.48 626.45 L 710.02 633.55 Q 727.5 650 727.5 674" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Sham Shui Po" data-to="Prince Edward" />
+  <path id="twl-edge-9" d="M 727.5 674 L 727.5 730" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Prince Edward" data-to="Mong Kok" />
+  <path id="twl-edge-10" d="M 727.5 730 L 727.5 810" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Mong Kok" data-to="Yau Ma Tei" />
+  <path id="twl-edge-11" d="M 727.5 810 L 727.5 850" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Yau Ma Tei" data-to="Jordan" />
+  <path id="twl-edge-12" d="M 727.5 850 L 727.5 872 Q 727.5 890 722.47 907.28" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Jordan" data-to="Tsim Sha Tsui" />
+  <path id="twl-edge-13" d="M 722.47 907.28 L 691.71 1012.96 Q 685 1036 661 1036" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Tsim Sha Tsui" data-to="Admiralty" />
+  <path id="twl-edge-14" d="M 661 1036 L 600 1036" stroke="#e2231a" stroke-width="10" data-line-id="twl" data-from="Admiralty" data-to="Central" />
+  <path id="sil-edge-0" d="M 387.5 1210 L 448.5 1210 Q 472.5 1210 495.4 1202.82" stroke="#b5bd00" stroke-width="10" data-line-id="sil" data-from="South Horizons" data-to="Lei Tung" />
+  <path id="sil-edge-1" d="M 495.4 1202.82 L 600 1170" stroke="#b5bd00" stroke-width="10" data-line-id="sil" data-from="Lei Tung" data-to="Wong Chuk Hang" />
+  <path id="sil-edge-2" d="M 600 1170 L 704.6 1137.18 Q 727.5 1130 716.24 1108.81" stroke="#b5bd00" stroke-width="10" data-line-id="sil" data-from="Wong Chuk Hang" data-to="Ocean Park" />
+  <path id="sil-edge-3" d="M 716.24 1108.81 L 685 1050" stroke="#b5bd00" stroke-width="10" data-line-id="sil" data-from="Ocean Park" data-to="Admiralty" />
+</g>
+<g id="terminus-badges">
+</g>
+<g id="interchange-links">
+  <line x1="600" y1="1050" x2="601.3" y2="1025.4" stroke="#111111" stroke-width="14" stroke-linecap="round" />
+  <line x1="600" y1="1050" x2="601.3" y2="1025.4" stroke="#ffffff" stroke-width="10" stroke-linecap="round" />
+  <line x1="727.5" y1="890" x2="770" y2="930" stroke="#111111" stroke-width="14" stroke-linecap="round" />
+  <line x1="727.5" y1="890" x2="770" y2="930" stroke="#ffffff" stroke-width="10" stroke-linecap="round" />
+</g>
+<g id="stations">
+  <circle data-station="Chai Wan" data-position-x="1492.5" data-position-y="1210" aria-label="Chai Wan (柴灣)" tabindex="0" role="button" cx="1492.5" cy="1210" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Heng Fa Chuen" data-position-x="1492.5" data-position-y="1130" aria-label="Heng Fa Chuen (杏花邨)" tabindex="0" role="button" cx="1492.5" cy="1130" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Shau Kei Wan" data-position-x="1450" data-position-y="1090" aria-label="Shau Kei Wan (筲箕灣)" tabindex="0" role="button" cx="1450" cy="1090" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Sai Wan Ho" data-position-x="1365" data-position-y="1050" aria-label="Sai Wan Ho (西灣河)" tabindex="0" role="button" cx="1365" cy="1050" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tai Koo" data-position-x="1280" data-position-y="1050" aria-label="Tai Koo (太古)" tabindex="0" role="button" cx="1280" cy="1050" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Fortress Hill" data-position-x="1025" data-position-y="1050" aria-label="Fortress Hill (炮台山)" tabindex="0" role="button" cx="1025" cy="1050" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tin Hau" data-position-x="940" data-position-y="1050" aria-label="Tin Hau (天后)" tabindex="0" role="button" cx="940" cy="1050" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Causeway Bay" data-position-x="855" data-position-y="1050" aria-label="Causeway Bay (銅鑼灣)" tabindex="0" role="button" cx="855" cy="1050" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Wan Chai" data-position-x="770" data-position-y="1050" aria-label="Wan Chai (灣仔)" tabindex="0" role="button" cx="770" cy="1050" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Sheung Wan" data-position-x="515" data-position-y="1050" aria-label="Sheung Wan (上環)" tabindex="0" role="button" cx="515" cy="1050" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Sai Ying Pun" data-position-x="430" data-position-y="1050" aria-label="Sai Ying Pun (西營盤)" tabindex="0" role="button" cx="430" cy="1050" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="HKU" data-position-x="345" data-position-y="1050" aria-label="HKU (香港大學)" tabindex="0" role="button" cx="345" cy="1050" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Kennedy Town" data-position-x="260" data-position-y="1050" aria-label="Kennedy Town (堅尼地城)" tabindex="0" role="button" cx="260" cy="1050" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Lam Tin" data-position-x="1365" data-position-y="810" aria-label="Lam Tin (藍田)" tabindex="0" role="button" cx="1365" cy="810" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Kwun Tong" data-position-x="1365" data-position-y="730" aria-label="Kwun Tong (觀塘)" tabindex="0" role="button" cx="1365" cy="730" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Ngau Tau Kok" data-position-x="1365" data-position-y="650" aria-label="Ngau Tau Kok (牛頭角)" tabindex="0" role="button" cx="1365" cy="650" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Kowloon Bay" data-position-x="1322.5" data-position-y="610" aria-label="Kowloon Bay (九龍灣)" tabindex="0" role="button" cx="1322.5" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Choi Hung" data-position-x="1237.5" data-position-y="610" aria-label="Choi Hung (彩虹)" tabindex="0" role="button" cx="1237.5" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Diamond Hill" data-position-x="1152.5" data-position-y="610" aria-label="Diamond Hill (鑽石山)" tabindex="0" role="button" cx="1152.5" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Wong Tai Sin" data-position-x="1067.5" data-position-y="610" aria-label="Wong Tai Sin (黃大仙)" tabindex="0" role="button" cx="1067.5" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Lok Fu" data-position-x="982.5" data-position-y="610" aria-label="Lok Fu (樂富)" tabindex="0" role="button" cx="982.5" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Kowloon Tong" data-position-x="897.5" data-position-y="610" aria-label="Kowloon Tong (九龍塘)" tabindex="0" role="button" cx="897.5" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Shek Kip Mei" data-position-x="770" data-position-y="610" aria-label="Shek Kip Mei (石硤尾)" tabindex="0" role="button" cx="770" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Ho Man Tin" data-position-x="940" data-position-y="810" aria-label="Ho Man Tin (何文田)" tabindex="0" role="button" cx="940" cy="810" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Whampoa" data-position-x="1025" data-position-y="890" aria-label="Whampoa (黃埔)" tabindex="0" role="button" cx="1025" cy="890" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Lo Wu" data-position-x="515" data-position-y="250" aria-label="Lo Wu (羅湖)" tabindex="0" role="button" cx="515" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Sheung Shui" data-position-x="600" data-position-y="250" aria-label="Sheung Shui (上水)" tabindex="0" role="button" cx="600" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Fanling" data-position-x="685" data-position-y="250" aria-label="Fanling (粉嶺)" tabindex="0" role="button" cx="685" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tai Wo" data-position-x="770" data-position-y="250" aria-label="Tai Wo (太和)" tabindex="0" role="button" cx="770" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tai Po Market" data-position-x="855" data-position-y="250" aria-label="Tai Po Market (大埔墟)" tabindex="0" role="button" cx="855" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="University" data-position-x="897.5" data-position-y="290" aria-label="University (大學)" tabindex="0" role="button" cx="897.5" cy="290" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Fo Tan" data-position-x="897.5" data-position-y="370" aria-label="Fo Tan (火炭)" tabindex="0" role="button" cx="897.5" cy="370" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Sha Tin" data-position-x="897.5" data-position-y="450" aria-label="Sha Tin (沙田)" tabindex="0" role="button" cx="897.5" cy="450" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tai Wai" data-position-x="897.5" data-position-y="530" aria-label="Tai Wai (大圍)" tabindex="0" role="button" cx="897.5" cy="530" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Mong Kok East" data-position-x="897.5" data-position-y="730" aria-label="Mong Kok East (旺角東)" tabindex="0" role="button" cx="897.5" cy="730" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Hung Hom" data-position-x="855" data-position-y="890" aria-label="Hung Hom (紅磡)" tabindex="0" role="button" cx="855" cy="890" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Exhibition Centre" data-position-x="770" data-position-y="1010" aria-label="Exhibition Centre (會展)" tabindex="0" role="button" cx="770" cy="1010" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Lok Ma Chau" data-position-x="430" data-position-y="290" aria-label="Lok Ma Chau (落馬洲)" tabindex="0" role="button" cx="430" cy="290" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tuen Mun" data-position-x="90" data-position-y="490" aria-label="Tuen Mun (屯門)" tabindex="0" role="button" cx="90" cy="490" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Siu Hong" data-position-x="90" data-position-y="410" aria-label="Siu Hong (兆康)" tabindex="0" role="button" cx="90" cy="410" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tin Shui Wai" data-position-x="90" data-position-y="330" aria-label="Tin Shui Wai (天水圍)" tabindex="0" role="button" cx="90" cy="330" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Long Ping" data-position-x="132.5" data-position-y="290" aria-label="Long Ping (朗屏)" tabindex="0" role="button" cx="132.5" cy="290" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Yuen Long" data-position-x="175" data-position-y="290" aria-label="Yuen Long (元朗)" tabindex="0" role="button" cx="175" cy="290" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Kam Sheung Road" data-position-x="175" data-position-y="410" aria-label="Kam Sheung Road (錦上路)" tabindex="0" role="button" cx="175" cy="410" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tsuen Wan West" data-position-x="175" data-position-y="530" aria-label="Tsuen Wan West (荃灣西)" tabindex="0" role="button" cx="175" cy="530" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Mei Foo" data-position-x="515" data-position-y="610" aria-label="Mei Foo (美孚)" tabindex="0" role="button" cx="515" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Nam Cheong" data-position-x="515" data-position-y="690" aria-label="Nam Cheong (南昌)" tabindex="0" role="button" cx="515" cy="690" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Austin" data-position-x="642.5" data-position-y="930" aria-label="Austin (柯士甸)" tabindex="0" role="button" cx="642.5" cy="930" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="East Tsim Sha Tsui" data-position-x="770" data-position-y="930" aria-label="East Tsim Sha Tsui (尖東)" tabindex="0" role="button" cx="770" cy="930" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="To Kwa Wan" data-position-x="1025" data-position-y="770" aria-label="To Kwa Wan (土瓜灣)" tabindex="0" role="button" cx="1025" cy="770" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Sung Wong Toi" data-position-x="1110" data-position-y="730" aria-label="Sung Wong Toi (宋皇臺)" tabindex="0" role="button" cx="1110" cy="730" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Kai Tak" data-position-x="1152.5" data-position-y="690" aria-label="Kai Tak (啟德)" tabindex="0" role="button" cx="1152.5" cy="690" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Hin Keng" data-position-x="1025" data-position-y="530" aria-label="Hin Keng (顯徑)" tabindex="0" role="button" cx="1025" cy="530" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Che Kung Temple" data-position-x="1025" data-position-y="450" aria-label="Che Kung Temple (車公廟)" tabindex="0" role="button" cx="1025" cy="450" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Sha Tin Wai" data-position-x="1025" data-position-y="370" aria-label="Sha Tin Wai (沙田圍)" tabindex="0" role="button" cx="1025" cy="370" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="City One" data-position-x="1025" data-position-y="250" aria-label="City One (第一城)" tabindex="0" role="button" cx="1025" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Shek Mun" data-position-x="1110" data-position-y="250" aria-label="Shek Mun (石門)" tabindex="0" role="button" cx="1110" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tai Shui Hang" data-position-x="1195" data-position-y="250" aria-label="Tai Shui Hang (大水坑)" tabindex="0" role="button" cx="1195" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Heng On" data-position-x="1280" data-position-y="250" aria-label="Heng On (恆安)" tabindex="0" role="button" cx="1280" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Ma On Shan" data-position-x="1365" data-position-y="250" aria-label="Ma On Shan (馬鞍山)" tabindex="0" role="button" cx="1365" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Wu Kai Sha" data-position-x="1450" data-position-y="250" aria-label="Wu Kai Sha (烏溪沙)" tabindex="0" role="button" cx="1450" cy="250" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tung Chung" data-position-x="175" data-position-y="930" aria-label="Tung Chung (東涌)" tabindex="0" role="button" cx="175" cy="930" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Sunny Bay" data-position-x="260" data-position-y="770" aria-label="Sunny Bay (欣澳)" tabindex="0" role="button" cx="260" cy="770" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tsing Yi" data-position-x="302.5" data-position-y="690" aria-label="Tsing Yi (青衣)" tabindex="0" role="button" cx="302.5" cy="690" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Lai King" data-position-x="430" data-position-y="610" aria-label="Lai King (茘景)" tabindex="0" role="button" cx="430" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Olympic" data-position-x="515" data-position-y="850" aria-label="Olympic (奧運)" tabindex="0" role="button" cx="515" cy="850" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Kowloon" data-position-x="515" data-position-y="930" aria-label="Kowloon (九龍)" tabindex="0" role="button" cx="515" cy="930" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Hong Kong" data-position-x="601.3" data-position-y="1025.4" aria-label="Hong Kong (香港)" tabindex="0" role="button" cx="601.3" cy="1025.4" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Po Lam" data-position-x="1705" data-position-y="690" aria-label="Po Lam (寶琳)" tabindex="0" role="button" cx="1705" cy="690" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Hang Hau" data-position-x="1705" data-position-y="770" aria-label="Hang Hau (坑口)" tabindex="0" role="button" cx="1705" cy="770" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tseung Kwan O" data-position-x="1620" data-position-y="850" aria-label="Tseung Kwan O (將軍澳)" tabindex="0" role="button" cx="1620" cy="850" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="LOHAS Park" data-position-x="1705" data-position-y="930" aria-label="LOHAS Park (康城)" tabindex="0" role="button" cx="1705" cy="930" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tsuen Wan" data-position-x="90" data-position-y="610" aria-label="Tsuen Wan (荃灣)" tabindex="0" role="button" cx="90" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tai Wo Hau" data-position-x="175" data-position-y="610" aria-label="Tai Wo Hau (大窩口)" tabindex="0" role="button" cx="175" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Kwai Hing" data-position-x="260" data-position-y="610" aria-label="Kwai Hing (葵興)" tabindex="0" role="button" cx="260" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Kwai Fong" data-position-x="345" data-position-y="610" aria-label="Kwai Fong (葵芳)" tabindex="0" role="button" cx="345" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Lai Chi Kok" data-position-x="557.5" data-position-y="610" aria-label="Lai Chi Kok (茘枝角)" tabindex="0" role="button" cx="557.5" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Cheung Sha Wan" data-position-x="600" data-position-y="610" aria-label="Cheung Sha Wan (長沙灣)" tabindex="0" role="button" cx="600" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Sham Shui Po" data-position-x="685" data-position-y="610" aria-label="Sham Shui Po (深水埗)" tabindex="0" role="button" cx="685" cy="610" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Jordan" data-position-x="727.5" data-position-y="850" aria-label="Jordan (佐敦)" tabindex="0" role="button" cx="727.5" cy="850" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Tsim Sha Tsui" data-position-x="727.5" data-position-y="890" aria-label="Tsim Sha Tsui (尖沙咀)" tabindex="0" role="button" cx="727.5" cy="890" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="South Horizons" data-position-x="387.5" data-position-y="1210" aria-label="South Horizons (海怡半島)" tabindex="0" role="button" cx="387.5" cy="1210" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Lei Tung" data-position-x="472.5" data-position-y="1210" aria-label="Lei Tung (利東)" tabindex="0" role="button" cx="472.5" cy="1210" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Wong Chuk Hang" data-position-x="600" data-position-y="1170" aria-label="Wong Chuk Hang (黃竹坑)" tabindex="0" role="button" cx="600" cy="1170" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <circle data-station="Ocean Park" data-position-x="727.5" data-position-y="1130" aria-label="Ocean Park (海洋公園)" tabindex="0" role="button" cx="727.5" cy="1130" r="6" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <rect data-station="North Point" data-position-x="1110" data-position-y="1050" aria-label="North Point (北角)" tabindex="0" role="button" x="1103" y="1043" width="14" height="28" rx="7" ry="7" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <rect data-station="Quarry Bay" data-position-x="1195" data-position-y="1050" aria-label="Quarry Bay (鰂魚涌)" tabindex="0" role="button" x="1188" y="1043" width="14" height="28" rx="7" ry="7" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <rect data-station="Admiralty" data-position-x="685" data-position-y="1050" aria-label="Admiralty (金鐘)" tabindex="0" role="button" x="678" y="1029" width="14" height="28" rx="7" ry="7" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <rect data-station="Central" data-position-x="600" data-position-y="1050" aria-label="Central (中環)" tabindex="0" role="button" x="593" y="1029" width="14" height="28" rx="7" ry="7" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <rect data-station="Tiu Keng Leng" data-position-x="1535" data-position-y="850" aria-label="Tiu Keng Leng (調景嶺)" tabindex="0" role="button" x="1528" y="829" width="14" height="28" rx="7" ry="7" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <rect data-station="Yau Tong" data-position-x="1407.5" data-position-y="850" aria-label="Yau Tong (油塘)" tabindex="0" role="button" x="1400.5" y="829" width="14" height="28" rx="7" ry="7" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <rect data-station="Mong Kok" data-position-x="727.5" data-position-y="730" aria-label="Mong Kok (旺角)" tabindex="0" role="button" x="720.5" y="723" width="28" height="14" rx="7" ry="7" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <rect data-station="Prince Edward" data-position-x="727.5" data-position-y="650" aria-label="Prince Edward (太子)" tabindex="0" role="button" x="720.5" y="643" width="28" height="14" rx="7" ry="7" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+  <rect data-station="Yau Ma Tei" data-position-x="727.5" data-position-y="810" aria-label="Yau Ma Tei (油麻地)" tabindex="0" role="button" x="720.5" y="803" width="28" height="14" rx="7" ry="7" fill="#ffffff" stroke="#111111" stroke-width="2.2" />
+</g>
+<g id="labels" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#222222">
+  <text data-station="Chai Wan" aria-label="Chai Wan (柴灣)" x="1506.5" y="1213" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Chai Wan</tspan><tspan x="1506.5" dy="12">柴灣</tspan></text>
+  <text data-station="Heng Fa Chuen" aria-label="Heng Fa Chuen (杏花邨)" x="1506.5" y="1133" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Heng Fa Chuen</tspan><tspan x="1506.5" dy="12">杏花邨</tspan></text>
+  <text data-station="Shau Kei Wan" aria-label="Shau Kei Wan (筲箕灣)" x="1450" y="1076" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 1450 1076)"><tspan>Shau Kei Wan</tspan><tspan x="1450" dy="12">筲箕灣</tspan></text>
+  <text data-station="Sai Wan Ho" aria-label="Sai Wan Ho (西灣河)" x="1365" y="1024" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Sai Wan Ho</tspan><tspan x="1365" dy="12">西灣河</tspan></text>
+  <text data-station="Tai Koo" aria-label="Tai Koo (太古)" x="1280" y="1074" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tai Koo</tspan><tspan x="1280" dy="12">太古</tspan></text>
+  <text data-station="Quarry Bay" aria-label="Quarry Bay (鰂魚涌)" x="1195" y="1088" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Quarry Bay</tspan><tspan x="1195" dy="12">鰂魚涌</tspan></text>
+  <text data-station="North Point" aria-label="North Point (北角)" x="1110" y="1088" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>North Point</tspan><tspan x="1110" dy="12">北角</tspan></text>
+  <text data-station="Fortress Hill" aria-label="Fortress Hill (炮台山)" x="1025" y="1036" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 1025 1036)"><tspan>Fortress Hill</tspan><tspan x="1025" dy="12">炮台山</tspan></text>
+  <text data-station="Tin Hau" aria-label="Tin Hau (天后)" x="940" y="1074" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tin Hau</tspan><tspan x="940" dy="12">天后</tspan></text>
+  <text data-station="Causeway Bay" aria-label="Causeway Bay (銅鑼灣)" x="855" y="1036" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 855 1036)"><tspan>Causeway Bay</tspan><tspan x="855" dy="12">銅鑼灣</tspan></text>
+  <text data-station="Wan Chai" aria-label="Wan Chai (灣仔)" x="770" y="1074" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Wan Chai</tspan><tspan x="770" dy="12">灣仔</tspan></text>
+  <text data-station="Admiralty" aria-label="Admiralty (金鐘)" x="685" y="1074" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Admiralty</tspan><tspan x="685" dy="12">金鐘</tspan></text>
+  <text data-station="Central" aria-label="Central (中環)" x="600" y="1074" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Central</tspan><tspan x="600" dy="12">中環</tspan></text>
+  <text data-station="Sheung Wan" aria-label="Sheung Wan (上環)" x="515" y="1074" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Sheung Wan</tspan><tspan x="515" dy="12">上環</tspan></text>
+  <text data-station="Sai Ying Pun" aria-label="Sai Ying Pun (西營盤)" x="430" y="1036" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 430 1036)"><tspan>Sai Ying Pun</tspan><tspan x="430" dy="12">西營盤</tspan></text>
+  <text data-station="HKU" aria-label="HKU (香港大學)" x="345" y="1074" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>HKU</tspan><tspan x="345" dy="12">香港大學</tspan></text>
+  <text data-station="Kennedy Town" aria-label="Kennedy Town (堅尼地城)" x="260" y="1036" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 260 1036)"><tspan>Kennedy Town</tspan><tspan x="260" dy="12">堅尼地城</tspan></text>
+  <text data-station="Tiu Keng Leng" aria-label="Tiu Keng Leng (調景嶺)" x="1535" y="874" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tiu Keng Leng</tspan><tspan x="1535" dy="12">調景嶺</tspan></text>
+  <text data-station="Yau Tong" aria-label="Yau Tong (油塘)" x="1407.5" y="822" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 1407.5 822)"><tspan>Yau Tong</tspan><tspan x="1407.5" dy="12">油塘</tspan></text>
+  <text data-station="Lam Tin" aria-label="Lam Tin (藍田)" x="1351" y="813" text-anchor="end" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Lam Tin</tspan><tspan x="1351" dy="12">藍田</tspan></text>
+  <text data-station="Kwun Tong" aria-label="Kwun Tong (觀塘)" x="1379" y="733" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Kwun Tong</tspan><tspan x="1379" dy="12">觀塘</tspan></text>
+  <text data-station="Ngau Tau Kok" aria-label="Ngau Tau Kok (牛頭角)" x="1379" y="653" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Ngau Tau Kok</tspan><tspan x="1379" dy="12">牛頭角</tspan></text>
+  <text data-station="Kowloon Bay" aria-label="Kowloon Bay (九龍灣)" x="1322.5" y="596" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 1322.5 596)"><tspan>Kowloon Bay</tspan><tspan x="1322.5" dy="12">九龍灣</tspan></text>
+  <text data-station="Choi Hung" aria-label="Choi Hung (彩虹)" x="1237.5" y="634" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Choi Hung</tspan><tspan x="1237.5" dy="12">彩虹</tspan></text>
+  <text data-station="Diamond Hill" aria-label="Diamond Hill (鑽石山)" x="1152.5" y="596" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 1152.5 596)"><tspan>Diamond Hill</tspan><tspan x="1152.5" dy="12">鑽石山</tspan></text>
+  <text data-station="Wong Tai Sin" aria-label="Wong Tai Sin (黃大仙)" x="1067.5" y="596" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 1067.5 596)"><tspan>Wong Tai Sin</tspan><tspan x="1067.5" dy="12">黃大仙</tspan></text>
+  <text data-station="Lok Fu" aria-label="Lok Fu (樂富)" x="982.5" y="634" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Lok Fu</tspan><tspan x="982.5" dy="12">樂富</tspan></text>
+  <text data-station="Kowloon Tong" aria-label="Kowloon Tong (九龍塘)" x="897.5" y="596" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 897.5 596)"><tspan>Kowloon Tong</tspan><tspan x="897.5" dy="12">九龍塘</tspan></text>
+  <text data-station="Shek Kip Mei" aria-label="Shek Kip Mei (石硤尾)" x="770" y="596" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 770 596)"><tspan>Shek Kip Mei</tspan><tspan x="770" dy="12">石硤尾</tspan></text>
+  <text data-station="Prince Edward" aria-label="Prince Edward (太子)" x="755.5" y="653" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Prince Edward</tspan><tspan x="755.5" dy="12">太子</tspan></text>
+  <text data-station="Mong Kok" aria-label="Mong Kok (旺角)" x="755.5" y="733" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Mong Kok</tspan><tspan x="755.5" dy="12">旺角</tspan></text>
+  <text data-station="Yau Ma Tei" aria-label="Yau Ma Tei (油麻地)" x="713.5" y="813" text-anchor="end" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Yau Ma Tei</tspan><tspan x="713.5" dy="12">油麻地</tspan></text>
+  <text data-station="Ho Man Tin" aria-label="Ho Man Tin (何文田)" x="940" y="784" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Ho Man Tin</tspan><tspan x="940" dy="12">何文田</tspan></text>
+  <text data-station="Whampoa" aria-label="Whampoa (黃埔)" x="1025" y="914" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Whampoa</tspan><tspan x="1025" dy="12">黃埔</tspan></text>
+  <text data-station="Lo Wu" aria-label="Lo Wu (羅湖)" x="515" y="224" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Lo Wu</tspan><tspan x="515" dy="12">羅湖</tspan></text>
+  <text data-station="Sheung Shui" aria-label="Sheung Shui (上水)" x="600" y="224" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Sheung Shui</tspan><tspan x="600" dy="12">上水</tspan></text>
+  <text data-station="Fanling" aria-label="Fanling (粉嶺)" x="685" y="274" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Fanling</tspan><tspan x="685" dy="12">粉嶺</tspan></text>
+  <text data-station="Tai Wo" aria-label="Tai Wo (太和)" x="770" y="274" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tai Wo</tspan><tspan x="770" dy="12">太和</tspan></text>
+  <text data-station="Tai Po Market" aria-label="Tai Po Market (大埔墟)" x="855" y="236" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 855 236)"><tspan>Tai Po Market</tspan><tspan x="855" dy="12">大埔墟</tspan></text>
+  <text data-station="University" aria-label="University (大學)" x="911.5" y="293" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>University</tspan><tspan x="911.5" dy="12">大學</tspan></text>
+  <text data-station="Fo Tan" aria-label="Fo Tan (火炭)" x="911.5" y="373" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Fo Tan</tspan><tspan x="911.5" dy="12">火炭</tspan></text>
+  <text data-station="Sha Tin" aria-label="Sha Tin (沙田)" x="911.5" y="453" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Sha Tin</tspan><tspan x="911.5" dy="12">沙田</tspan></text>
+  <text data-station="Tai Wai" aria-label="Tai Wai (大圍)" x="883.5" y="533" text-anchor="end" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tai Wai</tspan><tspan x="883.5" dy="12">大圍</tspan></text>
+  <text data-station="Mong Kok East" aria-label="Mong Kok East (旺角東)" x="911.5" y="733" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Mong Kok East</tspan><tspan x="911.5" dy="12">旺角東</tspan></text>
+  <text data-station="Hung Hom" aria-label="Hung Hom (紅磡)" x="869" y="893" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Hung Hom</tspan><tspan x="869" dy="12">紅磡</tspan></text>
+  <text data-station="Exhibition Centre" aria-label="Exhibition Centre (會展)" x="770" y="996" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 770 996)"><tspan>Exhibition Centre</tspan><tspan x="770" dy="12">會展</tspan></text>
+  <text data-station="Lok Ma Chau" aria-label="Lok Ma Chau (落馬洲)" x="430" y="314" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Lok Ma Chau</tspan><tspan x="430" dy="12">落馬洲</tspan></text>
+  <text data-station="Tuen Mun" aria-label="Tuen Mun (屯門)" x="104" y="493" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tuen Mun</tspan><tspan x="104" dy="12">屯門</tspan></text>
+  <text data-station="Siu Hong" aria-label="Siu Hong (兆康)" x="104" y="413" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Siu Hong</tspan><tspan x="104" dy="12">兆康</tspan></text>
+  <text data-station="Tin Shui Wai" aria-label="Tin Shui Wai (天水圍)" x="76" y="333" text-anchor="end" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tin Shui Wai</tspan><tspan x="76" dy="12">天水圍</tspan></text>
+  <text data-station="Long Ping" aria-label="Long Ping (朗屏)" x="132.5" y="276" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 132.5 276)"><tspan>Long Ping</tspan><tspan x="132.5" dy="12">朗屏</tspan></text>
+  <text data-station="Yuen Long" aria-label="Yuen Long (元朗)" x="189" y="293" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Yuen Long</tspan><tspan x="189" dy="12">元朗</tspan></text>
+  <text data-station="Kam Sheung Road" aria-label="Kam Sheung Road (錦上路)" x="189" y="413" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Kam Sheung Road</tspan><tspan x="189" dy="12">錦上路</tspan></text>
+  <text data-station="Tsuen Wan West" aria-label="Tsuen Wan West (荃灣西)" x="161" y="533" text-anchor="end" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tsuen Wan West</tspan><tspan x="161" dy="12">荃灣西</tspan></text>
+  <text data-station="Mei Foo" aria-label="Mei Foo (美孚)" x="515" y="584" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Mei Foo</tspan><tspan x="515" dy="12">美孚</tspan></text>
+  <text data-station="Nam Cheong" aria-label="Nam Cheong (南昌)" x="529" y="693" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Nam Cheong</tspan><tspan x="529" dy="12">南昌</tspan></text>
+  <text data-station="Austin" aria-label="Austin (柯士甸)" x="642.5" y="954" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Austin</tspan><tspan x="642.5" dy="12">柯士甸</tspan></text>
+  <text data-station="East Tsim Sha Tsui" aria-label="East Tsim Sha Tsui (尖東)" x="770" y="916" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 770 916)"><tspan>East Tsim Sha Tsui</tspan><tspan x="770" dy="12">尖東</tspan></text>
+  <text data-station="To Kwa Wan" aria-label="To Kwa Wan (土瓜灣)" x="1025" y="794" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>To Kwa Wan</tspan><tspan x="1025" dy="12">土瓜灣</tspan></text>
+  <text data-station="Sung Wong Toi" aria-label="Sung Wong Toi (宋皇臺)" x="1110" y="716" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(45 1110 716)"><tspan>Sung Wong Toi</tspan><tspan x="1110" dy="12">宋皇臺</tspan></text>
+  <text data-station="Kai Tak" aria-label="Kai Tak (啟德)" x="1166.5" y="693" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Kai Tak</tspan><tspan x="1166.5" dy="12">啟德</tspan></text>
+  <text data-station="Hin Keng" aria-label="Hin Keng (顯徑)" x="1025" y="504" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Hin Keng</tspan><tspan x="1025" dy="12">顯徑</tspan></text>
+  <text data-station="Che Kung Temple" aria-label="Che Kung Temple (車公廟)" x="1039" y="453" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Che Kung Temple</tspan><tspan x="1039" dy="12">車公廟</tspan></text>
+  <text data-station="Sha Tin Wai" aria-label="Sha Tin Wai (沙田圍)" x="1039" y="373" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Sha Tin Wai</tspan><tspan x="1039" dy="12">沙田圍</tspan></text>
+  <text data-station="City One" aria-label="City One (第一城)" x="1011" y="253" text-anchor="end" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>City One</tspan><tspan x="1011" dy="12">第一城</tspan></text>
+  <text data-station="Shek Mun" aria-label="Shek Mun (石門)" x="1110" y="274" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Shek Mun</tspan><tspan x="1110" dy="12">石門</tspan></text>
+  <text data-station="Tai Shui Hang" aria-label="Tai Shui Hang (大水坑)" x="1195" y="236" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 1195 236)"><tspan>Tai Shui Hang</tspan><tspan x="1195" dy="12">大水坑</tspan></text>
+  <text data-station="Heng On" aria-label="Heng On (恆安)" x="1280" y="274" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Heng On</tspan><tspan x="1280" dy="12">恆安</tspan></text>
+  <text data-station="Ma On Shan" aria-label="Ma On Shan (馬鞍山)" x="1365" y="274" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Ma On Shan</tspan><tspan x="1365" dy="12">馬鞍山</tspan></text>
+  <text data-station="Wu Kai Sha" aria-label="Wu Kai Sha (烏溪沙)" x="1450" y="274" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Wu Kai Sha</tspan><tspan x="1450" dy="12">烏溪沙</tspan></text>
+  <text data-station="Tung Chung" aria-label="Tung Chung (東涌)" x="161" y="933" text-anchor="end" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tung Chung</tspan><tspan x="161" dy="12">東涌</tspan></text>
+  <text data-station="Sunny Bay" aria-label="Sunny Bay (欣澳)" x="274" y="773" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Sunny Bay</tspan><tspan x="274" dy="12">欣澳</tspan></text>
+  <text data-station="Tsing Yi" aria-label="Tsing Yi (青衣)" x="302.5" y="714" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tsing Yi</tspan><tspan x="302.5" dy="12">青衣</tspan></text>
+  <text data-station="Lai King" aria-label="Lai King (茘景)" x="430" y="584" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Lai King</tspan><tspan x="430" dy="12">茘景</tspan></text>
+  <text data-station="Olympic" aria-label="Olympic (奧運)" x="529" y="853" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Olympic</tspan><tspan x="529" dy="12">奧運</tspan></text>
+  <text data-station="Kowloon" aria-label="Kowloon (九龍)" x="501" y="933" text-anchor="end" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Kowloon</tspan><tspan x="501" dy="12">九龍</tspan></text>
+  <text data-station="Hong Kong" aria-label="Hong Kong (香港)" x="615.3" y="1028.4" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Hong Kong</tspan><tspan x="615.3" dy="12">香港</tspan></text>
+  <text data-station="Po Lam" aria-label="Po Lam (寶琳)" x="1719" y="693" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Po Lam</tspan><tspan x="1719" dy="12">寶琳</tspan></text>
+  <text data-station="Hang Hau" aria-label="Hang Hau (坑口)" x="1719" y="773" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Hang Hau</tspan><tspan x="1719" dy="12">坑口</tspan></text>
+  <text data-station="Tseung Kwan O" aria-label="Tseung Kwan O (將軍澳)" x="1620" y="836" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 1620 836)"><tspan>Tseung Kwan O</tspan><tspan x="1620" dy="12">將軍澳</tspan></text>
+  <text data-station="LOHAS Park" aria-label="LOHAS Park (康城)" x="1705" y="954" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>LOHAS Park</tspan><tspan x="1705" dy="12">康城</tspan></text>
+  <text data-station="Tsuen Wan" aria-label="Tsuen Wan (荃灣)" x="90" y="634" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tsuen Wan</tspan><tspan x="90" dy="12">荃灣</tspan></text>
+  <text data-station="Tai Wo Hau" aria-label="Tai Wo Hau (大窩口)" x="175" y="634" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tai Wo Hau</tspan><tspan x="175" dy="12">大窩口</tspan></text>
+  <text data-station="Kwai Hing" aria-label="Kwai Hing (葵興)" x="260" y="634" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Kwai Hing</tspan><tspan x="260" dy="12">葵興</tspan></text>
+  <text data-station="Kwai Fong" aria-label="Kwai Fong (葵芳)" x="345" y="634" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Kwai Fong</tspan><tspan x="345" dy="12">葵芳</tspan></text>
+  <text data-station="Lai Chi Kok" aria-label="Lai Chi Kok (茘枝角)" x="557.5" y="596" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 557.5 596)"><tspan>Lai Chi Kok</tspan><tspan x="557.5" dy="12">茘枝角</tspan></text>
+  <text data-station="Cheung Sha Wan" aria-label="Cheung Sha Wan (長沙灣)" x="600" y="596" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 600 596)"><tspan>Cheung Sha Wan</tspan><tspan x="600" dy="12">長沙灣</tspan></text>
+  <text data-station="Sham Shui Po" aria-label="Sham Shui Po (深水埗)" x="685" y="596" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 685 596)"><tspan>Sham Shui Po</tspan><tspan x="685" dy="12">深水埗</tspan></text>
+  <text data-station="Jordan" aria-label="Jordan (佐敦)" x="741.5" y="853" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Jordan</tspan><tspan x="741.5" dy="12">佐敦</tspan></text>
+  <text data-station="Tsim Sha Tsui" aria-label="Tsim Sha Tsui (尖沙咀)" x="713.5" y="893" text-anchor="end" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Tsim Sha Tsui</tspan><tspan x="713.5" dy="12">尖沙咀</tspan></text>
+  <text data-station="South Horizons" aria-label="South Horizons (海怡半島)" x="387.5" y="1196" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none" transform="rotate(-45 387.5 1196)"><tspan>South Horizons</tspan><tspan x="387.5" dy="12">海怡半島</tspan></text>
+  <text data-station="Lei Tung" aria-label="Lei Tung (利東)" x="472.5" y="1234" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Lei Tung</tspan><tspan x="472.5" dy="12">利東</tspan></text>
+  <text data-station="Wong Chuk Hang" aria-label="Wong Chuk Hang (黃竹坑)" x="600" y="1194" text-anchor="middle" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Wong Chuk Hang</tspan><tspan x="600" dy="12">黃竹坑</tspan></text>
+  <text data-station="Ocean Park" aria-label="Ocean Park (海洋公園)" x="741.5" y="1133" text-anchor="start" pointer-events="none" style="user-select:none;-webkit-user-select:none"><tspan>Ocean Park</tspan><tspan x="741.5" dy="12">海洋公園</tspan></text>
+</g>
+<g id="legend" transform="translate(1485, 170)" data-legend-x="1485" data-legend-y="170" style="cursor:move">
+  <line x1="0" y1="0" x2="36" y2="0" stroke="#0075c2" stroke-width="8" />
+  <circle cx="18" cy="0" r="8.5" fill="#0075c2" stroke="#ffffff" stroke-width="2" />
+  <text x="46" y="4" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#333333">Island line</text>
+  <line x1="0" y1="24" x2="36" y2="24" stroke="#00ab4e" stroke-width="8" />
+  <circle cx="18" cy="24" r="8.5" fill="#00ab4e" stroke="#ffffff" stroke-width="2" />
+  <text x="46" y="28" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#333333">Kwun Tong line</text>
+  <line x1="0" y1="48" x2="36" y2="48" stroke="#53b7e8" stroke-width="8" />
+  <circle cx="18" cy="48" r="8.5" fill="#53b7e8" stroke="#ffffff" stroke-width="2" />
+  <text x="46" y="52" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#333333">East Rail line</text>
+  <line x1="0" y1="72" x2="36" y2="72" stroke="#9a3b26" stroke-width="8" />
+  <circle cx="18" cy="72" r="8.5" fill="#9a3b26" stroke="#ffffff" stroke-width="2" />
+  <text x="46" y="76" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#333333">Tuen Ma line</text>
+  <line x1="0" y1="96" x2="36" y2="96" stroke="#f7943e" stroke-width="8" />
+  <circle cx="18" cy="96" r="8.5" fill="#f7943e" stroke="#ffffff" stroke-width="2" />
+  <text x="46" y="100" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#333333">Tung Chung line</text>
+  <line x1="0" y1="120" x2="36" y2="120" stroke="#7d499d" stroke-width="8" />
+  <circle cx="18" cy="120" r="8.5" fill="#7d499d" stroke="#ffffff" stroke-width="2" />
+  <text x="46" y="124" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#333333">Tseung Kwan O line</text>
+  <line x1="0" y1="144" x2="36" y2="144" stroke="#e2231a" stroke-width="8" />
+  <circle cx="18" cy="144" r="8.5" fill="#e2231a" stroke="#ffffff" stroke-width="2" />
+  <text x="46" y="148" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#333333">Tsuen Wan line</text>
+  <line x1="0" y1="168" x2="36" y2="168" stroke="#b5bd00" stroke-width="8" />
+  <circle cx="18" cy="168" r="8.5" fill="#b5bd00" stroke="#ffffff" stroke-width="2" />
+  <text x="46" y="172" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#333333">South Island line</text>
+</g>
+</svg>

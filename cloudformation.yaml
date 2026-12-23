@@ -14,6 +14,9 @@ Parameters:
   StylesCssKey:
     Type: String
     Description: S3 key of styles.css in the deployment bucket.
+  MtrSvgKey:
+    Type: String
+    Description: S3 key of hk-mtr.svg in the deployment bucket.
   AssetsVersion:
     Type: String
     Description: Change this value whenever the staged website files change.
@@ -66,6 +69,7 @@ Resources:
                 Resource:
                   - !Sub 'arn:${AWS::Partition}:s3:::${DeploymentBucket}/${IndexHtmlKey}'
                   - !Sub 'arn:${AWS::Partition}:s3:::${DeploymentBucket}/${StylesCssKey}'
+                  - !Sub 'arn:${AWS::Partition}:s3:::${DeploymentBucket}/${MtrSvgKey}'
               - Effect: Allow
                 Action:
                   - s3:PutObject
@@ -73,6 +77,7 @@ Resources:
                 Resource:
                   - !Sub 'arn:${AWS::Partition}:s3:::${WebsiteBucket}/index.html'
                   - !Sub 'arn:${AWS::Partition}:s3:::${WebsiteBucket}/styles.css'
+                  - !Sub 'arn:${AWS::Partition}:s3:::${WebsiteBucket}/hk-mtr.svg'
 
   WebsiteAssetsFunction:
     Type: AWS::Lambda::Function
@@ -95,6 +100,7 @@ Resources:
               assets = [
                   (properties["IndexHtmlKey"], "index.html", "text/html; charset=utf-8"),
                   (properties["StylesCssKey"], "styles.css", "text/css; charset=utf-8"),
+                  (properties["MtrSvgKey"], "hk-mtr.svg", "image/svg+xml; charset=utf-8"),
               ]
               physical_id = event.get("PhysicalResourceId", "website-assets")
 
@@ -165,6 +171,7 @@ Resources:
       WebsiteBucket: !Ref WebsiteBucket
       IndexHtmlKey: !Ref IndexHtmlKey
       StylesCssKey: !Ref StylesCssKey
+      MtrSvgKey: !Ref MtrSvgKey
       AssetsVersion: !Ref AssetsVersion
 
   WebsiteBucket:
