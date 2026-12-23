@@ -3,6 +3,8 @@ MTR fare map
 
 After you find a route from start and destination stations, the website displays the route with all passing-by stations and next available train arrival time. A live demo hosting in AWS is at https://da2ye117iuwi.cloudfront.net/.
 
+![MTR fare map web UI](webUI.png)
+
 The real-time estimate is provided by the
 [MTR real-time train information API](https://data.gov.hk/en-data/dataset/mtr-data2-nexttrain-data/resource/103472ed-01be-4dda-92c6-30530dee022f), which is updated every 10 seconds.
 Route and fare data are sourced from the MTR open data CSVs:
