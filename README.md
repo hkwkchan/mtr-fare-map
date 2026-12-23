@@ -1,7 +1,7 @@
 # mtr-fare-map
 MTR fare map
 
-After you find a route from start and destination stations, the website displays the route with all passing-by stations and next available train arrival time. A live demo hosting in AWS is at https://d1o9hg7ev4qh0q.cloudfront.net.
+After you find a route from start and destination stations, the website displays the route with all passing-by stations and next available train arrival time. A live demo hosting in AWS is at https://da2ye117iuwi.cloudfront.net/.
 
 The real-time estimate is provided by the
 [MTR real-time train information API](https://data.gov.hk/en-data/dataset/mtr-data2-nexttrain-data/resource/103472ed-01be-4dda-92c6-30530dee022f), which is updated every 10 seconds.
@@ -130,7 +130,7 @@ Java 21 Lambda function. CloudFront serves the static files from S3 and sends
 need cross-origin requests. The HTTP API uses a `$default` route and stage, a
 Lambda proxy integration with payload format 1.0, and permission for that API
 to invoke the function. A CloudFormation custom resource copies the staged
-`index.html` and `styles.css` into the website bucket.
+`index.html`, `styles.css`, and `hk-mtr.svg` into the website bucket.
 
 The API stage has a best-effort throttle of 10 requests per second with a burst
 of 30, shared across callers rather than per user. Excess requests can receive
@@ -157,6 +157,9 @@ aws s3 cp fare/src/main/resources/static/index.html \
   "s3://${DEPLOYMENT_BUCKET}/site/index.html" --region "${REGION}"
 aws s3 cp fare/src/main/resources/static/styles.css \
   "s3://${DEPLOYMENT_BUCKET}/site/styles.css" --region "${REGION}"
+aws s3 cp fare/src/main/resources/static/hk-mtr.svg \
+  "s3://${DEPLOYMENT_BUCKET}/site/hk-mtr.svg" --region "${REGION}" \
+  --content-type "image/svg+xml"
 ```
 
 Then deploy or update the stack using AWS CLI credentials allowed to manage
@@ -172,6 +175,7 @@ aws cloudformation deploy \
     LambdaCodeKey="${LAMBDA_CODE_KEY}" \
     IndexHtmlKey=site/index.html \
     StylesCssKey=site/styles.css \
+    MtrSvgKey=site/hk-mtr.svg \
     AssetsVersion="${ASSETS_VERSION}" \
   --region "${REGION}"
 ```
